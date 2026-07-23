@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arm-onboarding-documentary-fixture"
+version = "1.0.0"
+description = "Synthetic fixture for package-onboarding acceptance tests"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
